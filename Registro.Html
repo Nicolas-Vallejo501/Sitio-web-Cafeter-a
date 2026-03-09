@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro · Coffee Rave</title>
+    <link rel="stylesheet" href="Estilos/Registro.Css">
+    <link rel="icon" href="Img/Mini Logo.png">
+</head>
+<body class="registro-body">
+
+<main class="registro-main">
+
+    <!-- LADO IZQUIERDO -->
+    <div class="registro-izquierda">
+        <div class="registro-contenedor-form">
+            <form class="registro-form-original">
+                <div class="campo-ovalado">
+                    <input type="text" placeholder="Nombre completo" required>
+                </div>
+
+                <div class="campo-ovalado">
+                    <input type="email" placeholder="Correo electrónico" required>
+                </div>
+
+                <div class="campo-ovalado">
+                    <input type="tel" placeholder="Teléfono (opcional)">
+                </div>
+
+                <div class="campo-ovalado">
+                    <div class="password-wrapper">
+                        <input type="password" id="password" placeholder="Contraseña" required>
+                        <button type="button" class="ver-password" aria-label="Ver contraseña">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fe7f2d">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="campo-ovalado">
+                    <input type="password" placeholder="Confirmar contraseña" required>
+                </div>
+
+                <!-- SEPARADOR + REDES SOCIALES -->
+                <div class="separador-minimo">
+                    <span>Continúa con</span>
+                </div>
+
+                <div class="social-minimo">
+                    <a href="https://google.com" class="social-icono google" aria-label="Registro con Google">
+                        <svg width="22" height="22" viewBox="0 0 24 24">
+                            <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
+                            <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+                            <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/>
+                            <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/>
+                        </svg>
+                    </a>
+                    <a href="https://facebook.com" class="social-icono facebook" aria-label="Registro con Facebook">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="#1877F2">
+                            <path d="M24 12.07C24 5.41 18.63 0 12 0S0 5.41 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.49h-2.8V24C19.62 23.1 24 18.1 24 12.07z"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- SOLO CHECKBOX CON LINK AL MODAL (sin cartel desplegable) -->
+                <div class="checkboxes-linea">
+                    <div class="campo-check">
+                        <label class="check-label">
+                            <input type="checkbox" name="terminos" required>
+                            <span class="check-custom"></span>
+                            <span class="check-texto">Acepto <a href="#" id="terminos-link-registro">términos</a></span>
+                        </label>
+                    </div>
+
+                    <div class="campo-check">
+                        <label class="check-label">
+                            <input type="checkbox" name="newsletter" checked>
+                            <span class="check-custom"></span>
+                            <span class="check-texto">Recibir ofertas</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- BOTÓN REGISTRO -->
+                <button type="submit" class="btn-registro-original">
+                    Crear cuenta
+                </button>
+
+                <!-- LINK LOGIN -->
+                <p class="login-link">
+                    ¿Ya tienes cuenta? <a href="#">Inicia sesión</a>
+                </p>
+            </form>
+        </div>
+    </div>
+
+    <!-- LADO DERECHO (sin cambios) -->
+    <div class="registro-derecha">
+        <div class="beneficios-header">
+            <h2 class="beneficios-titulo-simple">
+                Beneficios exclusivos
+            </h2>
+
+            <a href="Inicio.Html" class="btn-inicio">
+                <button>
+                    <span>Inicio</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 74 74" height="34" width="34">
+                        <circle stroke-width="3" stroke="black" r="35.5" cy="37" cx="37"></circle>
+                        <path fill="black" d="M25 35.5C24.1716 35.5 23.5 36.1716 23.5 37C23.5 37.8284 24.1716 38.5 25 38.5V35.5ZM49.0607 38.0607C49.6464 37.4749 49.6464 36.5251 49.0607 35.9393L39.5147 26.3934C38.9289 25.8076 37.9792 25.8076 37.3934 26.3934C36.8076 26.9792 36.8076 27.9289 37.3934 28.5147L45.8787 37L37.3934 45.4853C36.8076 46.0711 36.8076 47.0208 37.3934 47.6066C37.9792 48.1924 38.9289 48.1924 39.5147 47.6066L49.0607 38.0607ZM25 38.5L48 38.5V35.5L25 35.5V38.5Z"></path>
+                    </svg>
+                </button>
+            </a>
+        </div>
+
+        <!-- BENEFICIOS -->
+        <div class="beneficios-contenedor-simple">
+            <div class="beneficios-grid-oscuro">
+                <div class="beneficio-item-oscuro">
+                    <span class="beneficio-circulo-oscuro">🎁</span>
+                    <div>
+                        <strong>15% OFF</strong>
+                        <span>en primera compra</span>
+                    </div>
+                </div>
+                <div class="beneficio-item-oscuro">
+                    <span class="beneficio-circulo-oscuro">🚚</span>
+                    <div>
+                        <strong>Envío gratis</strong>
+                        <span>+$5000</span>
+                    </div>
+                </div>
+                <div class="beneficio-item-oscuro">
+                    <span class="beneficio-circulo-oscuro">🎂</span>
+                    <div>
+                        <strong>Bebida gratis</strong>
+                        <span>en tu cumpleaños</span>
+                    </div>
+                </div>
+                <div class="beneficio-item-oscuro">
+                    <span class="beneficio-circulo-oscuro">⭐</span>
+                    <div>
+                        <strong>Acceso anticipado</strong>
+                        <span>nuevos productos</span>
+                    </div>
+                </div>
+                <div class="beneficio-item-oscuro">
+                    <span class="beneficio-circulo-oscuro">💰</span>
+                    <div>
+                        <strong>Puntos por compra</strong>
+                        <span>canjeables</span>
+                    </div>
+                </div>
+                <div class="beneficio-item-oscuro">
+                    <span class="beneficio-circulo-oscuro">☕</span>
+                    <div>
+                        <strong>Recetas secretas</strong>
+                        <span>solo miembros</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<!-- MODAL DE TÉRMINOS (igual que antes) -->
+<div class="modal" id="terminos-modal-registro">
+    <article class="modal-container">
+        <header class="modal-container-header">
+            <span class="modal-container-title">
+                <svg aria-hidden="true" height="24" width="24" viewBox="0 0 24 24">
+                    <path d="M14 9V4H5v16h6.056c.328.417.724.785 1.18 1.085l1.39.915H3.993A.993.993 0 0 1 3 21.008V2.992C3 2.455 3.449 2 4.002 2h10.995L21 8v1h-7zm-2 2h9v5.949c0 .99-.501 1.916-1.336 2.465L16.5 21.498l-3.164-2.084A2.953 2.953 0 0 1 12 16.95V11zm2 5.949c0 .316.162.614.436.795l2.064 1.36 2.064-1.36a.954.954 0 0 0 .436-.795V13h-5v3.949z" fill="currentColor"></path>
+                </svg>
+                Términos y Condiciones
+            </span>
+            <button class="icon-button close-modal-registro">
+                <svg height="24" width="24" viewBox="0 0 24 24">
+                    <path d="M12 10.586l4.95-4.95 1.414 1.414-4.95 4.95 4.95 4.95-1.414 1.414-4.95-4.95-4.95 4.95-1.414-1.414 4.95-4.95-4.95-4.95L7.05 5.636z" fill="currentColor"></path>
+                </svg>
+            </button>
+        </header>
+        <section class="modal-container-body rtf">
+            <span>Bienvenido a Coffee Rave. Al registrarte, aceptas nuestros términos.</span>
+            <p><strong>1. Aceptación de términos</strong><br>Al registrarte en Coffee Rave, aceptas nuestros términos de servicio y política de privacidad.</p>
+            <p><strong>2. Uso de datos</strong><br>Tus datos serán utilizados para procesar pedidos, enviar ofertas personalizadas y mejorar tu experiencia.</p>
+            <p><strong>3. Comunicaciones</strong><br>Puedes recibir correos promocionales. Podrás darte de baja en cualquier momento.</p>
+            <p><strong>4. Protección</strong><br>Tus datos están protegidos bajo la ley de protección de datos personales.</p>
+            <p><strong>5. Menores de edad</strong><br>Debes ser mayor de 18 años o tener consentimiento parental para registrarte.</p>
+        </section>
+        <footer class="modal-container-footer">
+            <button class="button is-ghost close-modal-registro">Cerrar</button>
+            <button class="button is-primary accept-modal-registro">Aceptar</button>
+        </footer>
+    </article>
+</div>
+
+<script src="Scripts/Registro.js"></script>
+</body>
+</html>
